@@ -4,4 +4,5 @@ GENUARY is an artificially generated month of time where we build code that make
 
 <p align="center">
   <img src="day-04/day-04.png" width="48%">
+  <img src="day-05/day-05.png" width="48%">
 </p>
