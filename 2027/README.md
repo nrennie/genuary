@@ -8,6 +8,11 @@ GENUARY is an artificially generated month of time where we build code that make
 </p>
 
 <p align="center">
+  <img src="day-14/day-14.gif" width="48%">
+  <img src="day-17/day-17.png" width="48%">
+</p>
+
+<p align="center">
   <img src="day-25/day-25.png" width="48%">
   <img src="day-29/day-29.png" width="48%">
 </p>

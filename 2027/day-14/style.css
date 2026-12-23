@@ -1,0 +1,16 @@
+.ramp {
+  stroke: #000000;
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.wheel {
+  fill: #ffffff;
+  stroke: #A30000;
+  stroke-width: 4;
+}
+
+.spoke {
+  stroke: #A30000;
+  stroke-width: 2;
+}
