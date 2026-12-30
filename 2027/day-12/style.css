@@ -1,0 +1,11 @@
+#chart {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#chart canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
