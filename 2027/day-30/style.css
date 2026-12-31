@@ -1,0 +1,66 @@
+.terminal {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.terminal-window {
+  fill: #1e1e2e;
+}
+
+.terminal-bar {
+  fill: #313244;
+}
+
+.terminal-button.close {
+  fill: #ff5f57;
+}
+
+.terminal-button.minimise {
+  fill: #febc2e;
+}
+
+.terminal-button.maximise {
+  fill: #28c840;
+}
+
+.terminal-text {
+  fill: #cdd6f4;
+  font-family: "Fira Code", "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 28px;
+  white-space: pre;
+}
+
+.terminal-prompt {
+  fill: #a6e3a1;
+}
+
+.terminal-function {
+  fill: #89b4fa;
+}
+
+.terminal-string {
+  fill: #fab387;
+}
+
+.terminal-punctuation {
+  fill: #cba6f7;
+}
+
+.terminal-warning {
+  fill: #f9e2af;
+}
+
+.terminal-cursor {
+  animation: blink 1s steps(1) infinite;
+}
+
+.terminal-cursor.typing {
+  animation: none;
+}
+
+@keyframes blink {
+  50% {
+    fill-opacity: 0;
+  }
+}
